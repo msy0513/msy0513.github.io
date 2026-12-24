@@ -47,15 +47,16 @@ h1 span {
   width: min(90%,210px);
   height: auto;
   aspect-ratio: 1;
-  border-radius: 50%;
+  border-radius: 12px;
 }
 .portrait img {
   position: absolute;
-  width: 119%;
-  height: auto;
+  top: 0;
   right: 0;
-  top: 50%;
-  transform: translateY(-40%);
+  width: 121%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
 }
 nav, .links { display: flex; flex-wrap: wrap; align-items: baseline; }
 nav { justify-content: center; }
