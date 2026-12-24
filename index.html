@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shuyi Miao | 苗淑怡</title>
+  <meta name="description" content="Shuyi Miao (苗淑怡), PhD student in Applied Mathematics at Beihang University. Research on language model safety, interpretability, and blockchain security.">
+  <meta name="author" content="Shuyi Miao">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+</head>
+<body>
+<main>
+  <header>
+    <div class="intro">
+      <h1>Shuyi Miao <span lang="zh-Hans">苗淑怡</span></h1>
+      <p>I am a PhD student in Applied Mathematics at <a href="https://ev.buaa.edu.cn/">Beihang University</a>, advised by Wangjie Qiu and Zhiming Zheng.</p>
+      <p>In 2026, I was a visiting student at the <a href="https://www.nus.edu.sg/">National University of Singapore</a>, where I worked with Prof. Tat-Seng Chua on language model safety and interpretability.</p>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:shuyimiao@buaa.edu.cn">shuyimiao@buaa.edu.cn</a>
+        <a href="https://dblp.org/pid/348/1052.html">DBLP</a>
+        <a href="https://github.com/msy0513">GitHub</a>
+      </nav>
+    </div>
+    <img class="portrait" src="assets/shuyi-miao.webp" width="620" height="868" alt="Shuyi Miao">
+  </header>
+
+  <section id="research">
+    <h2>Research Interests</h2>
+    <p>My research focuses on <b>LLM safety and interpretability</b> and <b>blockchain security</b>. I study why a model might refuse the same request in one language but answer it in another, and how its internal activations can help us detect mistakes. On blockchains, I use transaction graphs to trace links between anonymous accounts and detect fraud across different networks.</p>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <article id="who-bridges-safety">
+      <h3><a href="https://arxiv.org/abs/2608.09095">Who Bridges Safety? Identifying and Targeting Cross-Lingual Shared Safety Pathways</a></h3>
+      <p><strong>Shuyi Miao</strong>, Wangjie Qiu, Pengyang Shao, Canran Xiao, Fei Shen, Zhiming Zheng, Tat-Seng Chua</p>
+      <p class="venue">AAAI 2027 <span>Accepted</span></p>
+      <div class="links"><a href="https://arxiv.org/pdf/2608.09095">paper</a><a href="https://github.com/msy0513/shared-safety-pathways">code</a></div>
+      <p class="summary">We identify safety pathways shared across languages. Fine-tuning just 0.46–0.71% of model parameters along these pathways improves safety in lower-resource languages.</p>
+    </article>
+    <article id="gradwatch">
+      <h3><a href="https://doi.org/10.1109/TIFS.2026.3674425">Tracing Your Account: A Gradient-Aware Dynamic Window Graph Framework for Ethereum Under Privacy-Preserving Services</a></h3>
+      <p><strong>Shuyi Miao</strong>, Wangjie Qiu, Xiaofan Tu, Yunze Li, Yongxin Wen, Zhiming Zheng</p>
+      <p class="venue">IEEE Transactions on Information Forensics and Security (TIFS), 2026</p>
+      <div class="links"><a href="https://arxiv.org/pdf/2603.14208">paper</a><a href="https://github.com/msy0513/GradWATCH">code</a></div>
+      <p class="summary">GradWATCH tracks changes in Ethereum transaction patterns over time to link accounts controlled by the same entity, even when mixing services obscure the flow of funds.</p>
+    </article>
+    <article id="dbg4eth">
+      <h3><a href="https://doi.org/10.1109/ICDE65448.2025.00102">Know Your Account: Double Graph Inference-Based Account De-Anonymization on Ethereum</a></h3>
+      <p><strong>Shuyi Miao</strong>, Wangjie Qiu, Hongwei Zheng, Qinnan Zhang, Xiaofan Tu, Xunan Liu, Yang Liu, Jin Dong, Zhiming Zheng</p>
+      <p class="venue">IEEE ICDE 2025</p>
+      <div class="links"><a href="https://ieeexplore.ieee.org/document/11112957/">paper</a><a href="https://github.com/msy0513/DBG4ETH-main">code</a></div>
+      <p class="summary">DBG4ETH combines a global graph of long-term interactions with a local graph of recent transactions to infer the identities of anonymous Ethereum accounts.</p>
+    </article>
+
+    <h2 id="preprints">Preprints</h2>
+    <article id="circe">
+      <h3><a href="https://arxiv.org/abs/2611.07948">Circe: Training-Free LLM Self-Evaluation via Component Interaction Consistency</a></h3>
+      <p><strong>Shuyi Miao</strong>, Zheng Li, Xu Xie, Linrui Xu, Fei Shen, Xiaoyu Du, Tat-Seng Chua</p>
+      <p class="venue">arXiv 2026</p>
+      <div class="links"><a href="https://arxiv.org/pdf/2611.07948">paper</a></div>
+      <p class="summary">Circe measures how attention and feed-forward layers interact to estimate whether a single answer is correct, without training a separate evaluator or sampling more answers.</p>
+    </article>
+    <article id="emorss">
+      <h3><a href="https://arxiv.org/abs/2610.04998">EmoRSS: Mitigating Emotion-Induced Over-Refusal in Large Language Models</a></h3>
+      <p><strong>Shuyi Miao</strong>, Yaojin Ma, Chenhang Cui, Xiaohao Liu, Shengda Zhuo, Yijun Tian, Fei Shen, Tat-Seng Chua</p>
+      <p class="venue">arXiv 2026</p>
+      <div class="links"><a href="https://arxiv.org/pdf/2610.04998">paper</a><a href="https://github.com/msy0513/EmoRSS">code</a></div>
+      <p class="summary">EmoRSS compares neutral and emotional versions of the same request to isolate how emotion affects refusal. It uses this signal to reduce unnecessary refusals of harmless requests.</p>
+    </article>
+    <article id="contractlens">
+      <h3><a href="https://arxiv.org/abs/2610.04992">ContractLens: Latent Security Knowledge for Malicious Smart Contract Detection</a></h3>
+      <p><strong>Shuyi Miao</strong>, Xinyi Huang, Wangjie Qiu, Fei Shen, Jinchun He, Zhiming Zheng, Tat-Seng Chua</p>
+      <p class="venue">arXiv 2026</p>
+      <div class="links"><a href="https://arxiv.org/pdf/2610.04992">paper</a></div>
+      <p class="summary">ContractLens finds neurons that respond to malicious logic even when code is rewritten. A lightweight classifier uses their activations to detect malicious contracts without fine-tuning the language model.</p>
+    </article>
+    <article id="unidetect">
+      <h3><a href="https://arxiv.org/abs/2604.12329">UniDetect: LLM-Driven Universal Fraud Detection across Heterogeneous Blockchains</a></h3>
+      <p><strong>Shuyi Miao</strong>, Wangjie Qiu, Shengda Zhuo, Fei Shen, Dan Lin, Xingtong Yu, Tat-Seng Chua, Zhiming Zheng</p>
+      <p class="venue">arXiv 2026</p>
+      <div class="links"><a href="https://arxiv.org/pdf/2604.12329">paper</a><a href="https://github.com/msy0513/UniDetect">code</a></div>
+      <p class="summary">UniDetect combines language model summaries of account activity with transaction graphs. It identified over 94.58% of fraudulent accounts in zero-shot tests across blockchains.</p>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <h3>Account identification on public blockchains</h3>
+    <p>Project lead, Beijing Advanced Innovation Center for Future Blockchain and Privacy Computing, 2024–2025</p>
+    <p class="summary">We built a system that analyzes account behavior to flag risky transactions before a user sends funds from a wallet.</p>
+    <h3>Adaptive configuration for ChainMaker</h3>
+    <p>Project lead, Beijing Academy of Blockchain and Edge Computing, 2023–2025</p>
+    <p class="summary">We used reinforcement learning to adjust blockchain parameters in real time as workloads changed in Internet of Things applications.</p>
+  </section>
+
+  <section id="service">
+    <h2>Service</h2>
+    <p>Conference reviewer for ICLR, KDD, WWW, AAAI, and WSDM.</p>
+    <p>Journal reviewer for <i>Pattern Recognition</i>.</p>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <dl>
+      <dt>Beihang University, Beijing, China</dt>
+      <dd>PhD in Applied Mathematics, September 2023 – Present</dd>
+      <dt>National University of Singapore, Singapore</dt>
+      <dd>Visiting student, February 2026 – December 2026</dd>
+      <dt>Taiyuan University of Technology, Taiyuan, China</dt>
+      <dd>Master of Engineering in Data Science and Technology, September 2020 – June 2023</dd>
+      <dd>Bachelor of Engineering in Software Engineering, September 2016 – June 2020</dd>
+    </dl>
+  </section>
+</main>
+<footer>
+  <p>Design inspired by <a href="https://yuyangzhao06.github.io/">Yuyang Zhao</a> and <a href="https://jonbarron.info/">Jon Barron</a>.</p>
+  <p>© 2026 Shuyi Miao</p>
+</footer>
+</body>
+</html>

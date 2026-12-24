@@ -1,0 +1,7 @@
+# Shuyi Miao · Academic homepage
+
+A static site for [msy0513.github.io](https://msy0513.github.io/). Open `index.html` locally to preview it. No build tools or external scripts are required.
+
+Edit the publication entries in `index.html`. Each first-author paper has a stable anchor, an author list, a venue, links and a short summary. Move accepted papers from Preprints to Publications and update the venue.
+
+The layout draws on [Yuyang Zhao’s homepage](https://yuyangzhao06.github.io/) and [Jon Barron’s homepage](https://jonbarron.info/).
