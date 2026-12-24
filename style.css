@@ -41,18 +41,27 @@ h1 span {
 .intro p { margin-bottom: 9px; }
 .contact { text-align: center; color: #555; }
 .portrait {
-  display: block;
+  position: relative;
+  overflow: hidden;
   justify-self: center;
   width: min(90%,210px);
   height: auto;
   aspect-ratio: 1;
-  object-fit: cover;
-  object-position: 50% 20%;
   border-radius: 50%;
+}
+.portrait img {
+  position: absolute;
+  width: 119%;
+  height: auto;
+  right: 0;
+  top: 50%;
+  transform: translateY(-40%);
 }
 nav, .links { display: flex; flex-wrap: wrap; align-items: baseline; }
 nav { justify-content: center; }
-nav a + a::before, .links a + a::before {
+nav > * { white-space: nowrap; }
+.cv-slot { color: #626262; }
+nav > * + *::before, .links a + a::before {
   content: "/";
   color: #777;
   padding: 0 .65em;
@@ -74,8 +83,10 @@ article { grid-template-columns: 35% minmax(0,1fr); gap: 18px; padding-block: 14
 #publications .venue { color: #c33529; }
 .venue span { color: #555; font-style: normal; font-size: .94em; }
 .venue span::before { content: "· "; }
-#projects h3:not(:first-of-type) { margin-top: 20px; }
-#projects .summary { margin-top: 3px; }
+#awards ul { list-style: none; padding: 0; margin: 0; }
+#awards li { display: grid; grid-template-columns: 5rem 1fr; gap: 14px; align-items: baseline; }
+#awards li + li { margin-top: 9px; }
+#awards time { color: #555; font-variant-numeric: tabular-nums; white-space: nowrap; }
 dt:not(:first-child) { margin-top: 13px; }
 #service p + p, dd { margin-top: 2px; }
 footer { color: #555; margin-top: 32px; font-size: .875rem; text-align: center; }
@@ -86,6 +97,13 @@ footer { color: #555; margin-top: 32px; font-size: .875rem; text-align: center; 
   h1 { font-size: clamp(1.72rem,7vw,2.25rem); }
   section { margin-top: 24px; }
   .links a { padding-block: 3px; }
+}
+@media (max-width: 490px) {
+  nav { column-gap: 14px; row-gap: 3px; }
+  nav > * + *::before { display: none; }
+  #awards li { grid-template-columns: 1fr; gap: 0; }
+  #awards time { font-size: .9rem; }
+  #awards li + li { margin-top: 14px; }
 }
 @media print {
   body { font-size: 11pt; padding: 0; }
