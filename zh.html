@@ -12,15 +12,32 @@
   <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
 </head>
 <body>
+  <div class="topbar">
+    <div class="bar-inner">
+      <button type="button" class="menu-toggle" aria-controls="sections" aria-expanded="false" hidden>
+        <svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 4h16M1 9h16M1 14h16"/></svg>
+        目录
+      </button>
+      <nav class="sections" id="sections" aria-label="页面导航">
+        <a href="#bio">个人简介</a>
+        <a href="#research">研究兴趣</a>
+        <a href="#publications">代表性论文</a>
+        <a href="#preprints">预印本</a>
+        <a href="#awards">竞赛奖励</a>
+        <a href="#service">学术服务</a>
+        <a href="#education">教育经历</a>
+      </nav>
+      <div class="language"><a lang="en" hreflang="en" href="index.html">English</a><span lang="zh-Hans" aria-current="page">中文</span></div>
+    </div>
+  </div>
 <main>
-  <div class="language"><a lang="en" hreflang="en" href="index.html">English</a><span lang="zh-Hans" aria-current="page">中文</span></div>
-  <header>
+  <header id="bio">
     <div class="intro">
       <h1>苗淑怡 <span lang="en">Shuyi Miao</span></h1>
       <p>我是<a href="https://www.buaa.edu.cn/">北京航空航天大学</a>应用数学专业博士研究生，导师为<a href="https://iai.buaa.edu.cn/info/1131/1712.htm">邱望洁副研究员</a>和<a href="https://www.buaa.edu.cn/info/1300/6070.htm">郑志明院士</a>。</p>
-      <p>我曾在<a href="https://www.nus.edu.sg/">新加坡国立大学</a>的 <a href="https://www.nextcenter.org/">NExT++ 研究中心</a>访学，在 <a href="https://latentknowledge.org/">Latent Knowledge 研究组</a>与<a href="https://www.comp.nus.edu.sg/cs/people/chuats/">蔡达成教授</a>和<a href="https://muzishen.github.io/">Fei Shen 博士（Research Fellow）</a>合作。</p>
+      <p>我曾在<a href="https://www.nus.edu.sg/">新加坡国立大学</a>的 <a href="https://www.nextcenter.org/">NExT++ 研究中心</a>访学，在 <a href="https://latentknowledge.org/">Latent Knowledge 研究组</a>与<a href="https://www.comp.nus.edu.sg/cs/people/chuats/">蔡达成教授</a>和<a href="https://muzishen.github.io/">沈飞博士</a>合作。</p>
       <p class="contact">shuyimiao [at] buaa.edu.cn</p>
-      <nav aria-label="联系方式与学术主页">
+      <nav class="profiles" aria-label="联系方式与学术主页">
         <a href="mailto:shuyimiao@buaa.edu.cn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>邮箱</a>
         <a href="https://scholar.google.com/scholar?hl=en&amp;q=author%3A%22Shuyi+Miao%22" title="在 Google Scholar 中搜索苗淑怡的论文"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M1 9 12 3l11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7"/></svg>Google Scholar</a>
         <a href="https://dblp.org/pid/348/1052.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h5l3 2 3-2h5v15h-5l-3 2-3-2H4zM12 6v15"/></svg>DBLP</a>
@@ -47,7 +64,7 @@
       <div class="details">
         <h3 lang="en"><a href="https://arxiv.org/abs/2608.09095">Who Bridges Safety? Identifying and Targeting Cross-Lingual Shared Safety Pathways</a></h3>
         <p lang="en"><strong>Shuyi Miao</strong>, Wangjie Qiu, Pengyang Shao, Canran Xiao, Fei Shen, Zhiming Zheng, Tat-Seng Chua</p>
-        <p class="venue">AAAI 2027 <span>已录用</span></p>
+        <p class="venue">AAAI Conference on Artificial Intelligence (AAAI), 2027 <span>已录用</span></p>
         <div class="links"><a href="https://arxiv.org/pdf/2608.09095">论文</a><a href="https://github.com/msy0513/shared-safety-pathways">代码</a></div>
       </div>
     </article>
@@ -69,7 +86,7 @@
       <div class="details">
         <h3 lang="en"><a href="https://doi.org/10.1109/ICDE65448.2025.00102">Know Your Account: Double Graph Inference-Based Account De-Anonymization on Ethereum</a></h3>
         <p lang="en"><strong>Shuyi Miao</strong>, Wangjie Qiu, Hongwei Zheng, Qinnan Zhang, Xiaofan Tu, Xunan Liu, Yang Liu, Jin Dong, Zhiming Zheng</p>
-        <p class="venue">IEEE ICDE 2025</p>
+        <p class="venue">IEEE International Conference on Data Engineering (ICDE), 2025</p>
         <div class="links"><a href="https://ieeexplore.ieee.org/document/11112957/">论文</a><a href="https://github.com/msy0513/DBG4ETH-main">代码</a></div>
       </div>
     </article>
@@ -156,33 +173,36 @@
   </section>
   <section id="education">
     <h2>教育与访学经历</h2>
-    <div class="school">
-      <img src="assets/schools/buaa.svg" alt="">
-      <div>
-        <h3>北京航空航天大学</h3>
-        <p>应用数学，博士研究生，2023 年 9 月至今</p>
+    <div class="schools">
+      <div class="school">
+        <img src="assets/schools/buaa.svg" width="36" height="36" alt="">
+        <div>
+          <h3>北京航空航天大学</h3>
+          <p>应用数学，博士研究生 <span class="dates">2023.09 – 至今</span></p>
+        </div>
       </div>
-    </div>
-    <div class="school">
-      <img src="assets/schools/nus.png" alt="">
-      <div>
-        <h3>新加坡国立大学</h3>
-        <p>访问学生，2026 年 2 月至 2026 年 12 月</p>
+      <div class="school">
+        <img src="assets/schools/nus.png" width="36" height="36" alt="">
+        <div>
+          <h3>新加坡国立大学</h3>
+          <p>访问学生 <span class="dates">2026.02 – 2026.12</span></p>
+        </div>
       </div>
-    </div>
-    <div class="school">
-      <img src="assets/schools/tyut.svg" alt="">
-      <div>
-        <h3>太原理工大学</h3>
-        <p>数据科学与技术，学术型硕士，2020 年 9 月至 2023 年 6 月</p>
-        <p>软件工程，工学学士，2016 年 9 月至 2020 年 6 月</p>
+      <div class="school">
+        <img src="assets/schools/tyut.svg" width="36" height="36" alt="">
+        <div>
+          <h3>太原理工大学</h3>
+          <p>数据科学与技术，学术型硕士 <span class="dates">2020.09 – 2023.06</span></p>
+          <p>软件工程，工学学士 <span class="dates">2016.09 – 2020.06</span></p>
+        </div>
       </div>
     </div>
   </section>
 </main>
 <footer>
-  <p>页面设计参考 <a href="https://yuyangzhao06.github.io/">Yuyang Zhao</a> 和 <a href="https://jonbarron.info/">Jon Barron</a>。</p>
+  <p>页面设计参考 <a href="https://yuyangzhao06.github.io/">Yuyang Zhao</a>、<a href="https://xiaohao-liu.github.io/">Xiaohao Liu</a> 和 <a href="https://jonbarron.info/">Jon Barron</a>。</p>
   <p>© 2026 苗淑怡</p>
 </footer>
+<script src="navigation.js"></script>
 </body>
 </html>
