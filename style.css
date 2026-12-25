@@ -166,16 +166,15 @@ article { grid-template-columns: 35% minmax(0,1fr); gap: 18px; padding-block: 14
   .preview:is(:hover,:focus-visible) img { transform: scale(1.04); }
 }
 .details > :not(:first-child) { margin-top: 2px; }
-.venue { font-style: italic; }
-#publications .venue { color: #c33529; }
+.venue { font-style: italic; color: inherit; }
 .venue span { color: #555; font-style: normal; font-size: .94em; }
 .venue span::before { content: "· "; }
 #awards ul { list-style: none; padding: 0; margin: 0; }
 #awards li { display: grid; grid-template-columns: 5rem 1fr; gap: 14px; align-items: baseline; }
 #awards li + li { margin-top: 9px; }
 #awards time { color: #555; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.schools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 16px; }
-.school { display: grid; grid-template-columns: 36px minmax(0,1fr); gap: 14px; align-items: start; }
+.school + .school { margin-top: 18px; }
+.school { width: 100%; margin-top: 16px; display: grid; grid-template-columns: 36px minmax(0,1fr); gap: 14px; align-items: start; }
 .school img { display: block; width: 36px; height: 36px; object-fit: contain; margin-top: 4px; }
 .school p {
   display: flex;
@@ -202,7 +201,6 @@ footer { color: #555; margin-top: 32px; font-size: .875rem; text-align: center; 
   .sections { gap: 16px; }
   .language { font-size: .84rem; }
   .language > * { padding-inline: 6px; }
-  .schools { gap: 16px; }
   .school { gap: 12px; }
 }
 @media (max-width: 700px) {
