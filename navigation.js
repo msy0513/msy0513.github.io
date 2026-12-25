@@ -1,21 +1,21 @@
 (() => {
-  const menu = document.querySelector('.menu-toggle')
   const bar = document.querySelector('.topbar')
-  const links = Array.from(document.querySelectorAll('.sections a'))
+  const strip = bar.querySelector('.sections')
+  const links = Array.from(strip.querySelectorAll('a'))
   const targets = links.map(link => document.getElementById(link.hash.slice(1)))
-  const language = document.querySelector('.language a')
-  const mobile = window.matchMedia('(max-width: 840px)')
-
-  function expand(open) {
-    menu.setAttribute('aria-expanded', String(open))
-  }
-  function resize() {
-    menu.hidden = !mobile.matches
-    expand(false)
-    update()
-  }
-
+  const language = bar.querySelector('.language a')
   let current = -1
+
+  // Only move the section strip. The language control stays in place.
+  function reveal(index) {
+    if (strip.scrollWidth <= strip.clientWidth) return
+    const bounds = strip.getBoundingClientRect()
+    const item = links[index].getBoundingClientRect()
+    if (index === 0) strip.scrollLeft = 0
+    else if (item.left < bounds.left) strip.scrollLeft += item.left - bounds.left - 12
+    else if (item.right > bounds.right) strip.scrollLeft += item.right - bounds.right + 12
+  }
+
   function update() {
     const line = bar.offsetHeight + 40
     let active = 0
@@ -29,28 +29,16 @@
     }
     if (current === active) return
     if (current >= 0) links[current].removeAttribute('aria-current')
+    else links[0].removeAttribute('aria-current')
     current = active
     links[current].setAttribute('aria-current', 'location')
     language.hash = current ? links[current].hash : ''
+    reveal(current)
   }
 
-  menu.addEventListener('click', () => expand(menu.getAttribute('aria-expanded') !== 'true'))
-  document.addEventListener('click', e => {
-    if (!menu.contains(e.target)) expand(false)
-  })
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-      expand(false)
-      menu.focus()
-    }
-  })
-  bar.addEventListener('focusout', e => {
-    if (!bar.contains(e.relatedTarget)) expand(false)
-  })
-  mobile.addEventListener('change', resize)
   window.addEventListener('scroll', update, { passive: true })
   window.addEventListener('hashchange', update)
-  window.addEventListener('resize', update)
-  window.addEventListener('load', update)
-  resize()
+  window.addEventListener('resize', () => { update(); reveal(current) })
+  window.addEventListener('load', () => { update(); reveal(current) })
+  update()
 })()
